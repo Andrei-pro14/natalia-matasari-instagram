@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #f9f0f5;
+  --warm: #f2e0ea;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  background: #f9f0f5;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+}
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 300;
+}
+h4 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+}
+
+h1 em,
+h2 em {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 300;
+}
+span {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+}
+
+.button,
+.nav {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+}
+
+.price,
+blockquote {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+}
